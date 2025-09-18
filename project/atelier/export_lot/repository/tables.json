@@ -1,0 +1,83 @@
+{
+    "tables": {
+        "bureau": {
+            "id_field": "id",
+            "where": "WHERE [bureau_lot]"
+        },
+        "lot": {
+            "id_field": "id",
+            "where": "WHERE [lot]"
+        },
+        "parcelle": {
+            "id_field": "id",
+            "foreign_keys_to": {
+                "table": "lot_parcelle",
+                "fk_field": "id_parcelle"
+            },
+            "where": "WHERE [lot]"
+        },
+        "lot_parcelle": {
+            "id_field": "id_parcelle;id_lot",
+            "foreign_keys_in": {
+                "table": "lot",
+                "fk_field": "id_lot"
+            },
+            "where": "WHERE [lot]"
+        },
+        "type_mesure": {
+            "id_field": "id",
+            "foreign_keys_to": {
+                "table": "voisin",
+                "fk_field": "type_mesure_id"
+            },
+            "where": "WHERE [lot]"
+        },
+        "type_point": {
+            "id_field": "id",
+            "foreign_keys_to": {
+                "table": "voisin",
+                "fk_field": "type_point_id"
+            },
+            "where": "WHERE [lot]"
+        },
+        "kobo_form_empty": {
+            "id_field": "id",
+            "foreign_keys": {
+                "table": "kobo_form_data",
+                "fk_field": "kobo_form_empty_id"
+            }
+        },
+        "kobo_form_data_status": {
+            "id_field": "id",
+            "foreign_keys_to": {
+                "table": "kobo_form_data",
+                "fk_field": "kobo_form_data_status_id"
+            },
+            "where": "WHERE [lot]"
+        },
+        "kobo_doc_attachment": {
+            "id_field": "id",
+            "foreign_keys_in": {
+                "table": "kobo_form_data",
+                "fk_field": "kobo_form_data_id"
+            },
+            "where": "WHERE [lot]"
+        },
+        "kobo_form_data": {
+            "id_field": "id",
+            "foreign_keys_in": {
+                "table": "parcelle",
+                "fk_field": "id_parcelle"
+            },
+            "where": "WHERE [lot] "
+        },
+        "parcelle_liasse": {
+            "id_field": "id_parcelle;id_liasse",
+            "foreign_keys_in": {
+                "table": "parcelle",
+                "fk_field": "id_parcelle"
+            },
+            "where": "WHERE [lot]"
+        }
+    }
+}

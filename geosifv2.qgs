@@ -1,0 +1,3108 @@
+<qgis projectname="" saveUserFull="admin" version="3.16.11-Hannover" saveUser="dina" saveDateTime="2023-05-30T11:13:02" isFirstLoaded="true">
+  <homePath path="" />
+  <title />
+  <autotransaction active="0" />
+  <evaluateDefaultValues active="0" />
+  <trust active="0" />
+  <projectCrs>
+    <spatialrefsys>
+      <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+      <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+      <srsid>3188</srsid>
+      <srid>32738</srid>
+      <authid>EPSG:32738</authid>
+      <description>WGS 84 / UTM zone 38S</description>
+      <projectionacronym>utm</projectionacronym>
+      <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </projectCrs>
+  <layer-tree-group>
+    <customproperties />
+    <layer-tree-group expanded="1" name="Couche de contr&#244;le" checked="Qt::Checked">
+      <customproperties />
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;point_controle&quot; (geom)" patch_size="-1,-1" expanded="1" name="Point de contr&#244;le" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="point_controle_e96447cd_6f16_4b94_8388_69d8aa716a59" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+    </layer-tree-group>
+    <layer-tree-group expanded="1" name="Couches syst&#232;mes" checked="Qt::Checked">
+      <customproperties />
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;annotation&quot; (geom)" patch_size="-1,-1" expanded="1" name="Annotation" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="annotation_98812208_b19a_4afc_984d_6afa4266c0f2" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;point_construction&quot; (geom)" patch_size="-1,-1" expanded="1" name="Point de bornage" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="point_construction_f9772fe2_c742_478d_8ca2_b21489444b38" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;voisin&quot; (geom)" patch_size="-1,-1" expanded="1" name="Voisin" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="voisin_dcd324d9_9166_4c45_882a_82ac806276c6" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=MultiLineString checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;amorce&quot; (geom)" patch_size="-1,-1" expanded="1" name="Amorce" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="amorce_1affe605_1cc8_45c3_b4f2_2c8d2b68f9a3" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=MultiLineString checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;ligne_particuliere&quot; (geom)" patch_size="-1,-1" expanded="1" name="Ligne particuli&#232;re" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="ligne_particuliere_03bfbe08_09e3_4bb7_9bd7_06516b32ba0e" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;zone_particuliere&quot; (geom)" patch_size="-1,-1" expanded="1" name="Zone particuli&#232;re" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="zone_particuliere_a7ef5bbd_a0a5_4386_a840_990f85731abf" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;parcelle&quot; (geom)" patch_size="-1,-1" expanded="1" name="Parcelle" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="parcelle_1865cc46_85c9_442b_9759_68a6a1a22233" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;lot&quot; (geom)" patch_size="-1,-1" expanded="1" name="Lot" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="lot_a2b819e0_a3c2_45e6_b2f1_4f6941d194f8" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+    </layer-tree-group>
+    <layer-tree-group expanded="1" name="Zone d'exclusion" checked="Qt::Checked">
+      <customproperties />
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=MultiLineString checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;ligne_exclusion&quot; (geom)" patch_size="-1,-1" expanded="1" name="Ligne d'exclusion" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="ligne_exclusion_5a936e3a_b95b_456a_903f_c668a5149f9f" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+      <layer-tree-layer source="dbname='{dbname}' host={host} port={port} user='{user}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table=&quot;public&quot;.&quot;zone_exclusion&quot; (geom)" patch_size="-1,-1" expanded="1" name="Zone d'exclusion" legend_split_behavior="0" providerKey="postgres" legend_exp="" id="zone_exclusion_d854e33f_77f4_4a86_add4_e72f58eb6620" checked="Qt::Checked">
+        <customproperties />
+      </layer-tree-layer>
+    </layer-tree-group>
+    <custom-order enabled="0">
+      <item>amorce_1affe605_1cc8_45c3_b4f2_2c8d2b68f9a3</item>
+      <item>annotation_98812208_b19a_4afc_984d_6afa4266c0f2</item>
+      <item>ligne_exclusion_5a936e3a_b95b_456a_903f_c668a5149f9f</item>
+      <item>ligne_particuliere_03bfbe08_09e3_4bb7_9bd7_06516b32ba0e</item>
+      <item>lot_a2b819e0_a3c2_45e6_b2f1_4f6941d194f8</item>
+      <item>parcelle_1865cc46_85c9_442b_9759_68a6a1a22233</item>
+      <item>point_construction_f9772fe2_c742_478d_8ca2_b21489444b38</item>
+      <item>point_controle_e96447cd_6f16_4b94_8388_69d8aa716a59</item>
+      <item>voisin_dcd324d9_9166_4c45_882a_82ac806276c6</item>
+      <item>zone_exclusion_d854e33f_77f4_4a86_add4_e72f58eb6620</item>
+      <item>zone_particuliere_a7ef5bbd_a0a5_4386_a840_990f85731abf</item>
+    </custom-order>
+  </layer-tree-group>
+  <snapping-settings unit="1" tolerance="12" mode="2" intersection-snapping="0" maxScale="0" scaleDependencyMode="0" minScale="0" self-snapping="0" enabled="0" type="1">
+    <individual-layer-settings>
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="zone_particuliere_a7ef5bbd_a0a5_4386_a840_990f85731abf" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="ligne_exclusion_5a936e3a_b95b_456a_903f_c668a5149f9f" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="voisin_dcd324d9_9166_4c45_882a_82ac806276c6" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="amorce_1affe605_1cc8_45c3_b4f2_2c8d2b68f9a3" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="point_construction_f9772fe2_c742_478d_8ca2_b21489444b38" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="point_controle_e96447cd_6f16_4b94_8388_69d8aa716a59" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="lot_a2b819e0_a3c2_45e6_b2f1_4f6941d194f8" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="annotation_98812208_b19a_4afc_984d_6afa4266c0f2" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="parcelle_1865cc46_85c9_442b_9759_68a6a1a22233" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="ligne_particuliere_03bfbe08_09e3_4bb7_9bd7_06516b32ba0e" enabled="0" type="1" units="1" />
+      <layer-setting tolerance="12" maxScale="0" minScale="0" id="zone_exclusion_d854e33f_77f4_4a86_add4_e72f58eb6620" enabled="0" type="1" units="1" />
+    </individual-layer-settings>
+  </snapping-settings>
+  <relations />
+  <mapcanvas name="theMapCanvas" annotationsVisible="1">
+    <units>meters</units>
+    <extent>
+      <xmin>700653.55469018314033747</xmin>
+      <ymin>7668172.6166984848678112</ymin>
+      <xmax>769163.38003149721771479</xmax>
+      <ymax>7718997.94437980093061924</ymax>
+    </extent>
+    <rotation>0</rotation>
+    <destinationsrs>
+      <spatialrefsys>
+        <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+        <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+        <srsid>3188</srsid>
+        <srid>32738</srid>
+        <authid>EPSG:32738</authid>
+        <description>WGS 84 / UTM zone 38S</description>
+        <projectionacronym>utm</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </destinationsrs>
+    <rendermaptile>0</rendermaptile>
+    <expressionContextScope />
+  </mapcanvas>
+  <projectModels />
+  <legend updateDrawingOrder="true">
+    <legendgroup name="Couche de contr&#244;le" open="true" checked="Qt::Checked">
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Point de contr&#244;le" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="point_controle_e96447cd_6f16_4b94_8388_69d8aa716a59" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+    </legendgroup>
+    <legendgroup name="Couches syst&#232;mes" open="true" checked="Qt::Checked">
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Annotation" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="annotation_98812208_b19a_4afc_984d_6afa4266c0f2" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Point de bornage" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="point_construction_f9772fe2_c742_478d_8ca2_b21489444b38" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Voisin" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="voisin_dcd324d9_9166_4c45_882a_82ac806276c6" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Amorce" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="amorce_1affe605_1cc8_45c3_b4f2_2c8d2b68f9a3" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Ligne particuli&#232;re" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="ligne_particuliere_03bfbe08_09e3_4bb7_9bd7_06516b32ba0e" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Zone particuli&#232;re" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="zone_particuliere_a7ef5bbd_a0a5_4386_a840_990f85731abf" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Parcelle" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="parcelle_1865cc46_85c9_442b_9759_68a6a1a22233" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Lot" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="lot_a2b819e0_a3c2_45e6_b2f1_4f6941d194f8" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+    </legendgroup>
+    <legendgroup name="Zone d'exclusion" open="true" checked="Qt::Checked">
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Ligne d'exclusion" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="ligne_exclusion_5a936e3a_b95b_456a_903f_c668a5149f9f" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+      <legendlayer showFeatureCount="0" drawingOrder="-1" name="Zone d'exclusion" open="true" checked="Qt::Checked">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="zone_exclusion_d854e33f_77f4_4a86_add4_e72f58eb6620" visible="1" isInOverview="0" />
+        </filegroup>
+      </legendlayer>
+    </legendgroup>
+  </legend>
+  <mapViewDocks />
+  <mapViewDocks3D />
+  <main-annotation-layer autoRefreshEnabled="0" refreshOnNotifyEnabled="0" autoRefreshTime="0" refreshOnNotifyMessage="" type="annotation">
+    <id>Annotations_ab6c6c5b_bdfe_4ccf_a1dc_046f18d5bfeb</id>
+    <datasource />
+    <keywordList>
+      <value />
+    </keywordList>
+    <layername>Annotations</layername>
+    <srs>
+      <spatialrefsys>
+        <wkt />
+        <proj4 />
+        <srsid>0</srsid>
+        <srid>0</srid>
+        <authid />
+        <description />
+        <projectionacronym />
+        <ellipsoidacronym />
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </srs>
+    <resourceMetadata>
+      <identifier />
+      <parentidentifier />
+      <language />
+      <type />
+      <title />
+      <abstract />
+      <links />
+      <fees />
+      <encoding />
+      <crs>
+        <spatialrefsys>
+          <wkt />
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description />
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </crs>
+      <extent />
+    </resourceMetadata>
+    <items />
+    <layerOpacity>1</layerOpacity>
+  </main-annotation-layer>
+  <projectlayers>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Line" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="MultiLineString" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>amorce_1affe605_1cc8_45c3_b4f2_2c8d2b68f9a3</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=MultiLineString checkPrimaryKeyUnicity='0' table="public"."amorce" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Amorce</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent />
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="line" alpha="1">
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+              <prop k="align_dash_pattern" v="0" />
+              <prop k="capstyle" v="square" />
+              <prop k="customdash" v="5;2" />
+              <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="customdash_unit" v="MM" />
+              <prop k="dash_pattern_offset" v="0" />
+              <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="dash_pattern_offset_unit" v="MM" />
+              <prop k="draw_inside_polygon" v="0" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="line_color" v="190,207,80,255" />
+              <prop k="line_style" v="solid" />
+              <prop k="line_width" v="0.26" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="ring_filter" v="0" />
+              <prop k="tweak_dash_pattern_on_corners" v="0" />
+              <prop k="use_custom_dash" v="0" />
+              <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option value="" type="QString" />
+        </activeChecks>
+        <checkConfiguration />
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="id_parcelle">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_value">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_correction">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="id_parcelle" />
+        <alias index="2" name="" field="json_value" />
+        <alias index="3" name="" field="json_correction" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="id_parcelle" />
+        <default applyOnUpdate="0" expression="" field="json_value" />
+        <default applyOnUpdate="0" expression="" field="json_correction" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="1" exp_strength="0" unique_strength="0" notnull_strength="1" field="id_parcelle" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_value" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_correction" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="id_parcelle" desc="" />
+        <constraint exp="" field="json_value" desc="" />
+        <constraint exp="" field="json_correction" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns />
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable />
+      <labelOnTop />
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression />
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Point" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="Point" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>annotation_98812208_b19a_4afc_984d_6afa4266c0f2</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table="public"."annotation" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Annotation</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent />
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="marker" alpha="1">
+            <layer locked="0" pass="0" class="SimpleMarker" enabled="1">
+              <prop k="angle" v="0" />
+              <prop k="color" v="152,125,183,255" />
+              <prop k="horizontal_anchor_point" v="1" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="name" v="circle" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="35,35,35,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0" />
+              <prop k="outline_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="scale_method" v="diameter" />
+              <prop k="size" v="2" />
+              <prop k="size_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="size_unit" v="MM" />
+              <prop k="vertical_anchor_point" v="1" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option value="" type="QString" />
+        </activeChecks>
+        <checkConfiguration />
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="id_parcelle">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="note">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_value">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_correction">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="id_parcelle" />
+        <alias index="2" name="" field="note" />
+        <alias index="3" name="" field="json_value" />
+        <alias index="4" name="" field="json_correction" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="id_parcelle" />
+        <default applyOnUpdate="0" expression="" field="note" />
+        <default applyOnUpdate="0" expression="" field="json_value" />
+        <default applyOnUpdate="0" expression="" field="json_correction" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="1" exp_strength="0" unique_strength="0" notnull_strength="1" field="id_parcelle" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="note" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_value" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_correction" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="id_parcelle" desc="" />
+        <constraint exp="" field="note" desc="" />
+        <constraint exp="" field="json_value" desc="" />
+        <constraint exp="" field="json_correction" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns />
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable />
+      <labelOnTop />
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression />
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Line" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="MultiLineString" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>ligne_exclusion_5a936e3a_b95b_456a_903f_c668a5149f9f</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=MultiLineString checkPrimaryKeyUnicity='0' table="public"."ligne_exclusion" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Ligne d'exclusion</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <contact>
+          <name />
+          <organization />
+          <position />
+          <voice />
+          <fax />
+          <email />
+          <role />
+        </contact>
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent>
+          <spatial dimensions="2" minx="0" crs="EPSG:32738" minz="0" maxz="0" maxx="0" miny="0" maxy="0" />
+          <temporal>
+            <period>
+              <start />
+              <end />
+            </period>
+          </temporal>
+        </extent>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="categorizedSymbol" attr="type">
+        <categories>
+          <category label="Rivi&#232;re" value="rivi&#232;re" symbol="0" render="true" />
+          <category label="Route" value="route" symbol="1" render="true" />
+        </categories>
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="line" alpha="1">
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+              <prop k="align_dash_pattern" v="0" />
+              <prop k="capstyle" v="square" />
+              <prop k="customdash" v="5;2" />
+              <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="customdash_unit" v="MM" />
+              <prop k="dash_pattern_offset" v="0" />
+              <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="dash_pattern_offset_unit" v="MM" />
+              <prop k="draw_inside_polygon" v="0" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="line_color" v="72,123,182,255" />
+              <prop k="line_style" v="solid" />
+              <prop k="line_width" v="0.66" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="ring_filter" v="0" />
+              <prop k="tweak_dash_pattern_on_corners" v="0" />
+              <prop k="use_custom_dash" v="0" />
+              <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol force_rhr="0" name="1" clip_to_extent="1" type="line" alpha="1">
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+              <prop k="align_dash_pattern" v="0" />
+              <prop k="capstyle" v="square" />
+              <prop k="customdash" v="5;2" />
+              <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="customdash_unit" v="MM" />
+              <prop k="dash_pattern_offset" v="0" />
+              <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="dash_pattern_offset_unit" v="MM" />
+              <prop k="draw_inside_polygon" v="0" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="line_color" v="125,139,143,255" />
+              <prop k="line_style" v="solid" />
+              <prop k="line_width" v="0.26" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="ring_filter" v="0" />
+              <prop k="tweak_dash_pattern_on_corners" v="0" />
+              <prop k="use_custom_dash" v="0" />
+              <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <source-symbol>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="line" alpha="1">
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+              <prop k="align_dash_pattern" v="0" />
+              <prop k="capstyle" v="square" />
+              <prop k="customdash" v="5;2" />
+              <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="customdash_unit" v="MM" />
+              <prop k="dash_pattern_offset" v="0" />
+              <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="dash_pattern_offset_unit" v="MM" />
+              <prop k="draw_inside_polygon" v="0" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="line_color" v="84,176,74,255" />
+              <prop k="line_style" v="solid" />
+              <prop k="line_width" v="0.66" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="ring_filter" v="0" />
+              <prop k="tweak_dash_pattern_on_corners" v="0" />
+              <prop k="use_custom_dash" v="0" />
+              <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </source-symbol>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties>
+        <property value="0" key="embeddedWidgets/count" />
+        <property key="variableNames" />
+        <property key="variableValues" />
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer attributeLegend="1" diagramType="Histogram">
+        <DiagramCategory penWidth="0" minScaleDenominator="0" barWidth="5" penColor="#000000" sizeType="MM" penAlpha="255" sizeScale="3x:0,0,0,0,0,0" lineSizeScale="3x:0,0,0,0,0,0" scaleBasedVisibility="0" spacing="5" rotationOffset="270" direction="0" minimumSize="0" backgroundColor="#ffffff" width="15" diagramOrientation="Up" spacingUnitScale="3x:0,0,0,0,0,0" lineSizeType="MM" height="15" enabled="0" opacity="1" maxScaleDenominator="1e+08" scaleDependency="Area" labelPlacementMethod="XHeight" backgroundAlpha="255" spacingUnit="MM" showAxis="1">
+          <fontProperties style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" />
+          <attribute label="" color="#000000" field="" />
+          <axisSymbol>
+            <symbol force_rhr="0" name="" clip_to_extent="1" type="line" alpha="1">
+              <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+                <prop k="align_dash_pattern" v="0" />
+                <prop k="capstyle" v="square" />
+                <prop k="customdash" v="5;2" />
+                <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="customdash_unit" v="MM" />
+                <prop k="dash_pattern_offset" v="0" />
+                <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="dash_pattern_offset_unit" v="MM" />
+                <prop k="draw_inside_polygon" v="0" />
+                <prop k="joinstyle" v="bevel" />
+                <prop k="line_color" v="35,35,35,255" />
+                <prop k="line_style" v="solid" />
+                <prop k="line_width" v="0.26" />
+                <prop k="line_width_unit" v="MM" />
+                <prop k="offset" v="0" />
+                <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="offset_unit" v="MM" />
+                <prop k="ring_filter" v="0" />
+                <prop k="tweak_dash_pattern_on_corners" v="0" />
+                <prop k="use_custom_dash" v="0" />
+                <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option value="" name="name" type="QString" />
+                    <Option name="properties" />
+                    <Option value="collection" name="type" type="QString" />
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings priority="0" obstacle="0" showAll="1" dist="0" linePlacementFlags="18" zIndex="0" placement="2">
+        <properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks />
+        <checkConfiguration />
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="type">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="type" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="type" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="type" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="type" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns>
+          <column name="id" hidden="0" width="-1" type="field" />
+          <column name="type" hidden="0" width="-1" type="field" />
+          <column hidden="1" width="-1" type="actions" />
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode># -*- coding: utf-8 -*-
+"""
+Les formulaires QGIS peuvent avoir une fonction Python qui sera appel&#233;e &#224; l'ouverture du formulaire.
+
+Utilisez cette fonction pour ajouter plus de fonctionnalit&#233;s &#224; vos formulaires.
+
+Entrez le nom de la fonction dans le champ "Fonction d'initialisation Python".
+Voici un exemple &#224; suivre:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget, "MyLineEdit")
+
+</editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field editable="1" name="id" />
+        <field editable="1" name="type" />
+      </editable>
+      <labelOnTop>
+        <field labelOnTop="0" name="id" />
+        <field labelOnTop="0" name="type" />
+      </labelOnTop>
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression>"id"</previewExpression>
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Line" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="MultiLineString" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>ligne_particuliere_03bfbe08_09e3_4bb7_9bd7_06516b32ba0e</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=MultiLineString checkPrimaryKeyUnicity='0' table="public"."ligne_particuliere" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Ligne particuli&#232;re</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent />
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="line" alpha="1">
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+              <prop k="align_dash_pattern" v="0" />
+              <prop k="capstyle" v="square" />
+              <prop k="customdash" v="5;2" />
+              <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="customdash_unit" v="MM" />
+              <prop k="dash_pattern_offset" v="0" />
+              <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="dash_pattern_offset_unit" v="MM" />
+              <prop k="draw_inside_polygon" v="0" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="line_color" v="183,72,75,255" />
+              <prop k="line_style" v="solid" />
+              <prop k="line_width" v="0.26" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="ring_filter" v="0" />
+              <prop k="tweak_dash_pattern_on_corners" v="0" />
+              <prop k="use_custom_dash" v="0" />
+              <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option value="" type="QString" />
+        </activeChecks>
+        <checkConfiguration />
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_value">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_correction">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="json_value" />
+        <alias index="2" name="" field="json_correction" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="json_value" />
+        <default applyOnUpdate="0" expression="" field="json_correction" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_value" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_correction" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="json_value" desc="" />
+        <constraint exp="" field="json_correction" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns />
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable />
+      <labelOnTop />
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression />
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Polygon" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="MultiPolygon" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>lot_a2b819e0_a3c2_45e6_b2f1_4f6941d194f8</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table="public"."lot" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Lot</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <contact>
+          <name />
+          <organization />
+          <position />
+          <voice />
+          <fax />
+          <email />
+          <role />
+        </contact>
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent>
+          <spatial dimensions="2" minx="0" crs="EPSG:32738" minz="0" maxz="0" maxx="0" miny="0" maxy="0" />
+          <temporal>
+            <period>
+              <start />
+              <end />
+            </period>
+          </temporal>
+        </extent>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="fill" alpha="1">
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+              <prop k="align_dash_pattern" v="0" />
+              <prop k="capstyle" v="square" />
+              <prop k="customdash" v="5;2" />
+              <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="customdash_unit" v="MM" />
+              <prop k="dash_pattern_offset" v="0" />
+              <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="dash_pattern_offset_unit" v="MM" />
+              <prop k="draw_inside_polygon" v="0" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="line_color" v="246,35,35,255" />
+              <prop k="line_style" v="solid" />
+              <prop k="line_width" v="0.46" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="ring_filter" v="0" />
+              <prop k="tweak_dash_pattern_on_corners" v="0" />
+              <prop k="use_custom_dash" v="0" />
+              <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties>
+        <property value="0" key="embeddedWidgets/count" />
+        <property key="variableNames" />
+        <property key="variableValues" />
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer attributeLegend="1" diagramType="Histogram">
+        <DiagramCategory penWidth="0" minScaleDenominator="0" barWidth="5" penColor="#000000" sizeType="MM" penAlpha="255" sizeScale="3x:0,0,0,0,0,0" lineSizeScale="3x:0,0,0,0,0,0" scaleBasedVisibility="0" spacing="5" rotationOffset="270" direction="0" minimumSize="0" backgroundColor="#ffffff" width="15" diagramOrientation="Up" spacingUnitScale="3x:0,0,0,0,0,0" lineSizeType="MM" height="15" enabled="0" opacity="1" maxScaleDenominator="1e+08" scaleDependency="Area" labelPlacementMethod="XHeight" backgroundAlpha="255" spacingUnit="MM" showAxis="1">
+          <fontProperties style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" />
+          <attribute label="" color="#000000" field="" />
+          <axisSymbol>
+            <symbol force_rhr="0" name="" clip_to_extent="1" type="line" alpha="1">
+              <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+                <prop k="align_dash_pattern" v="0" />
+                <prop k="capstyle" v="square" />
+                <prop k="customdash" v="5;2" />
+                <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="customdash_unit" v="MM" />
+                <prop k="dash_pattern_offset" v="0" />
+                <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="dash_pattern_offset_unit" v="MM" />
+                <prop k="draw_inside_polygon" v="0" />
+                <prop k="joinstyle" v="bevel" />
+                <prop k="line_color" v="35,35,35,255" />
+                <prop k="line_style" v="solid" />
+                <prop k="line_width" v="0.26" />
+                <prop k="line_width_unit" v="MM" />
+                <prop k="offset" v="0" />
+                <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="offset_unit" v="MM" />
+                <prop k="ring_filter" v="0" />
+                <prop k="tweak_dash_pattern_on_corners" v="0" />
+                <prop k="use_custom_dash" v="0" />
+                <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option value="" name="name" type="QString" />
+                    <Option name="properties" />
+                    <Option value="collection" name="type" type="QString" />
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings priority="0" obstacle="0" showAll="1" dist="0" linePlacementFlags="18" zIndex="0" placement="1">
+        <properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks />
+        <checkConfiguration type="Map">
+          <Option name="QgsGeometryGapCheck" type="Map">
+            <Option value="0" name="allowedGapsBuffer" type="double" />
+            <Option value="false" name="allowedGapsEnabled" type="bool" />
+            <Option value="" name="allowedGapsLayer" type="QString" />
+          </Option>
+        </checkConfiguration>
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="nom">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="agent1">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="agent2">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="id_reference">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="nom" />
+        <alias index="2" name="" field="agent1" />
+        <alias index="3" name="" field="agent2" />
+        <alias index="4" name="" field="id_reference" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="'MANDOTO-lot9'" field="nom" />
+        <default applyOnUpdate="0" expression="" field="agent1" />
+        <default applyOnUpdate="0" expression="" field="agent2" />
+        <default applyOnUpdate="0" expression="" field="id_reference" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="nom" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="agent1" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="agent2" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="id_reference" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="nom" desc="" />
+        <constraint exp="" field="agent1" desc="" />
+        <constraint exp="" field="agent2" desc="" />
+        <constraint exp="" field="id_reference" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns>
+          <column name="id" hidden="0" width="-1" type="field" />
+          <column name="nom" hidden="0" width="-1" type="field" />
+          <column name="agent1" hidden="0" width="-1" type="field" />
+          <column name="agent2" hidden="0" width="-1" type="field" />
+          <column name="id_reference" hidden="0" width="-1" type="field" />
+          <column hidden="1" width="-1" type="actions" />
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode># -*- coding: utf-8 -*-
+"""
+Les formulaires QGIS peuvent avoir une fonction Python qui sera appel&#233;e &#224; l'ouverture du formulaire.
+
+Utilisez cette fonction pour ajouter plus de fonctionnalit&#233;s &#224; vos formulaires.
+
+Entrez le nom de la fonction dans le champ "Fonction d'initialisation Python".
+Voici un exemple &#224; suivre:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget, "MyLineEdit")
+
+</editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field editable="1" name="agent1" />
+        <field editable="1" name="agent2" />
+        <field editable="1" name="id" />
+        <field editable="1" name="id_reference" />
+        <field editable="1" name="nom" />
+      </editable>
+      <labelOnTop>
+        <field labelOnTop="0" name="agent1" />
+        <field labelOnTop="0" name="agent2" />
+        <field labelOnTop="0" name="id" />
+        <field labelOnTop="0" name="id_reference" />
+        <field labelOnTop="0" name="nom" />
+      </labelOnTop>
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression>"nom"</previewExpression>
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Polygon" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="MultiPolygon" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>parcelle_1865cc46_85c9_442b_9759_68a6a1a22233</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table="public"."parcelle" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Parcelle</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <contact>
+          <name />
+          <organization />
+          <position />
+          <voice />
+          <fax />
+          <email />
+          <role />
+        </contact>
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent>
+          <spatial dimensions="2" minx="0" crs="EPSG:32738" minz="0" maxz="0" maxx="0" miny="0" maxy="0" />
+          <temporal>
+            <period>
+              <start />
+              <end />
+            </period>
+          </temporal>
+        </extent>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="fill" alpha="1">
+            <layer locked="0" pass="0" class="SimpleFill" enabled="1">
+              <prop k="border_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="color" v="231,213,193,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="148,89,22,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties>
+        <property value="0" key="embeddedWidgets/count" />
+        <property key="variableNames" />
+        <property key="variableValues" />
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer attributeLegend="1" diagramType="Histogram">
+        <DiagramCategory penWidth="0" minScaleDenominator="0" barWidth="5" penColor="#000000" sizeType="MM" penAlpha="255" sizeScale="3x:0,0,0,0,0,0" lineSizeScale="3x:0,0,0,0,0,0" scaleBasedVisibility="0" spacing="5" rotationOffset="270" direction="0" minimumSize="0" backgroundColor="#ffffff" width="15" diagramOrientation="Up" spacingUnitScale="3x:0,0,0,0,0,0" lineSizeType="MM" height="15" enabled="0" opacity="1" maxScaleDenominator="1e+08" scaleDependency="Area" labelPlacementMethod="XHeight" backgroundAlpha="255" spacingUnit="MM" showAxis="1">
+          <fontProperties style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" />
+          <attribute label="" color="#000000" field="" />
+          <axisSymbol>
+            <symbol force_rhr="0" name="" clip_to_extent="1" type="line" alpha="1">
+              <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+                <prop k="align_dash_pattern" v="0" />
+                <prop k="capstyle" v="square" />
+                <prop k="customdash" v="5;2" />
+                <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="customdash_unit" v="MM" />
+                <prop k="dash_pattern_offset" v="0" />
+                <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="dash_pattern_offset_unit" v="MM" />
+                <prop k="draw_inside_polygon" v="0" />
+                <prop k="joinstyle" v="bevel" />
+                <prop k="line_color" v="35,35,35,255" />
+                <prop k="line_style" v="solid" />
+                <prop k="line_width" v="0.26" />
+                <prop k="line_width_unit" v="MM" />
+                <prop k="offset" v="0" />
+                <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="offset_unit" v="MM" />
+                <prop k="ring_filter" v="0" />
+                <prop k="tweak_dash_pattern_on_corners" v="0" />
+                <prop k="use_custom_dash" v="0" />
+                <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option value="" name="name" type="QString" />
+                    <Option name="properties" />
+                    <Option value="collection" name="type" type="QString" />
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings priority="0" obstacle="0" showAll="1" dist="0" linePlacementFlags="18" zIndex="0" placement="1">
+        <properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks />
+        <checkConfiguration type="Map">
+          <Option name="QgsGeometryGapCheck" type="Map">
+            <Option value="0" name="allowedGapsBuffer" type="double" />
+            <Option value="false" name="allowedGapsEnabled" type="bool" />
+            <Option value="" name="allowedGapsLayer" type="QString" />
+          </Option>
+        </checkConfiguration>
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_value">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_correction">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="json_value" />
+        <alias index="2" name="" field="json_correction" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="json_value" />
+        <default applyOnUpdate="0" expression="" field="json_correction" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_value" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_correction" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="json_value" desc="" />
+        <constraint exp="" field="json_correction" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns>
+          <column name="id" hidden="0" width="-1" type="field" />
+          <column name="json_value" hidden="0" width="-1" type="field" />
+          <column name="json_correction" hidden="0" width="-1" type="field" />
+          <column hidden="1" width="-1" type="actions" />
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode># -*- coding: utf-8 -*-
+"""
+Les formulaires QGIS peuvent avoir une fonction Python qui sera appel&#233;e &#224; l'ouverture du formulaire.
+
+Utilisez cette fonction pour ajouter plus de fonctionnalit&#233;s &#224; vos formulaires.
+
+Entrez le nom de la fonction dans le champ "Fonction d'initialisation Python".
+Voici un exemple &#224; suivre:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget, "MyLineEdit")
+
+</editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field editable="1" name="id" />
+        <field editable="1" name="json_correction" />
+        <field editable="1" name="json_value" />
+      </editable>
+      <labelOnTop>
+        <field labelOnTop="0" name="id" />
+        <field labelOnTop="0" name="json_correction" />
+        <field labelOnTop="0" name="json_value" />
+      </labelOnTop>
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression>"id"</previewExpression>
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Point" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="Point" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>point_construction_f9772fe2_c742_478d_8ca2_b21489444b38</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table="public"."point_construction" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Point de bornage</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent />
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="marker" alpha="1">
+            <layer locked="0" pass="0" class="SimpleMarker" enabled="1">
+              <prop k="angle" v="0" />
+              <prop k="color" v="141,90,153,255" />
+              <prop k="horizontal_anchor_point" v="1" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="name" v="circle" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="35,35,35,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0" />
+              <prop k="outline_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="scale_method" v="diameter" />
+              <prop k="size" v="2" />
+              <prop k="size_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="size_unit" v="MM" />
+              <prop k="vertical_anchor_point" v="1" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option value="" type="QString" />
+        </activeChecks>
+        <checkConfiguration />
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="id_parcelle">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_value">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_correction">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="id_parcelle" />
+        <alias index="2" name="" field="json_value" />
+        <alias index="3" name="" field="json_correction" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="id_parcelle" />
+        <default applyOnUpdate="0" expression="" field="json_value" />
+        <default applyOnUpdate="0" expression="" field="json_correction" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="1" exp_strength="0" unique_strength="0" notnull_strength="1" field="id_parcelle" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_value" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_correction" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="id_parcelle" desc="" />
+        <constraint exp="" field="json_value" desc="" />
+        <constraint exp="" field="json_correction" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns />
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable />
+      <labelOnTop />
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression />
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Point" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="Point" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>point_controle_e96447cd_6f16_4b94_8388_69d8aa716a59</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table="public"."point_controle" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Point de contr&#244;le</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent />
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="marker" alpha="1">
+            <layer locked="0" pass="0" class="SimpleMarker" enabled="1">
+              <prop k="angle" v="0" />
+              <prop k="color" v="243,166,178,255" />
+              <prop k="horizontal_anchor_point" v="1" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="name" v="circle" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="35,35,35,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0" />
+              <prop k="outline_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="scale_method" v="diameter" />
+              <prop k="size" v="2" />
+              <prop k="size_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="size_unit" v="MM" />
+              <prop k="vertical_anchor_point" v="1" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option value="" type="QString" />
+        </activeChecks>
+        <checkConfiguration />
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="id_parcelle">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="type_erreur">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="observation">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="id_parcelle" />
+        <alias index="2" name="" field="type_erreur" />
+        <alias index="3" name="" field="observation" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="id_parcelle" />
+        <default applyOnUpdate="0" expression="" field="type_erreur" />
+        <default applyOnUpdate="0" expression="" field="observation" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="id_parcelle" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="type_erreur" />
+        <constraint constraints="1" exp_strength="0" unique_strength="0" notnull_strength="1" field="observation" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="id_parcelle" desc="" />
+        <constraint exp="" field="type_erreur" desc="" />
+        <constraint exp="" field="observation" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns />
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable />
+      <labelOnTop />
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression />
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Point" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="Point" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>voisin_dcd324d9_9166_4c45_882a_82ac806276c6</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=Point checkPrimaryKeyUnicity='0' table="public"."voisin" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Voisin</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent />
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="marker" alpha="1">
+            <layer locked="0" pass="0" class="SimpleMarker" enabled="1">
+              <prop k="angle" v="0" />
+              <prop k="color" v="114,155,111,255" />
+              <prop k="horizontal_anchor_point" v="1" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="name" v="circle" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="35,35,35,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0" />
+              <prop k="outline_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="scale_method" v="diameter" />
+              <prop k="size" v="2" />
+              <prop k="size_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="size_unit" v="MM" />
+              <prop k="vertical_anchor_point" v="1" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option value="" type="QString" />
+        </activeChecks>
+        <checkConfiguration />
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="id_parcelle">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_value">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_correction">
+          <editWidget type="">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="id_parcelle" />
+        <alias index="2" name="" field="json_value" />
+        <alias index="3" name="" field="json_correction" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="id_parcelle" />
+        <default applyOnUpdate="0" expression="" field="json_value" />
+        <default applyOnUpdate="0" expression="" field="json_correction" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="id_parcelle" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_value" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_correction" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="id_parcelle" desc="" />
+        <constraint exp="" field="json_value" desc="" />
+        <constraint exp="" field="json_correction" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns />
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable />
+      <labelOnTop />
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression />
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Polygon" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="MultiPolygon" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>zone_exclusion_d854e33f_77f4_4a86_add4_e72f58eb6620</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table="public"."zone_exclusion" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Zone d'exclusion</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <contact>
+          <name />
+          <organization />
+          <position />
+          <voice />
+          <fax />
+          <email />
+          <role />
+        </contact>
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent>
+          <spatial dimensions="2" minx="0" crs="EPSG:32738" minz="0" maxz="0" maxx="0" miny="0" maxy="0" />
+          <temporal>
+            <period>
+              <start />
+              <end />
+            </period>
+          </temporal>
+        </extent>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="categorizedSymbol" attr="type">
+        <categories>
+          <category label="For&#234;t class&#233;e" value="For&#234;t class&#233;e" symbol="0" render="true" />
+          <category label="Parc naturel" value="Parc naturel" symbol="1" render="true" />
+          <category label="Terres domaniales" value="Terres domaniales" symbol="2" render="true" />
+        </categories>
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="fill" alpha="1">
+            <layer locked="0" pass="0" class="SimpleFill" enabled="1">
+              <prop k="border_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="color" v="77,175,74,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="56,128,54,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol force_rhr="0" name="1" clip_to_extent="1" type="fill" alpha="1">
+            <layer locked="0" pass="0" class="SimpleFill" enabled="1">
+              <prop k="border_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="color" v="143,102,96,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="35,35,35,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+          <symbol force_rhr="0" name="2" clip_to_extent="1" type="fill" alpha="1">
+            <layer locked="0" pass="0" class="SimpleFill" enabled="1">
+              <prop k="border_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="color" v="150,150,150,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="247,247,247,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <source-symbol>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="fill" alpha="1">
+            <layer locked="0" pass="0" class="SimpleFill" enabled="1">
+              <prop k="border_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="color" v="44,180,60,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="35,35,35,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </source-symbol>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties>
+        <property value="0" key="embeddedWidgets/count" />
+        <property key="variableNames" />
+        <property key="variableValues" />
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer attributeLegend="1" diagramType="Histogram">
+        <DiagramCategory penWidth="0" minScaleDenominator="0" barWidth="5" penColor="#000000" sizeType="MM" penAlpha="255" sizeScale="3x:0,0,0,0,0,0" lineSizeScale="3x:0,0,0,0,0,0" scaleBasedVisibility="0" spacing="5" rotationOffset="270" direction="0" minimumSize="0" backgroundColor="#ffffff" width="15" diagramOrientation="Up" spacingUnitScale="3x:0,0,0,0,0,0" lineSizeType="MM" height="15" enabled="0" opacity="1" maxScaleDenominator="1e+08" scaleDependency="Area" labelPlacementMethod="XHeight" backgroundAlpha="255" spacingUnit="MM" showAxis="1">
+          <fontProperties style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" />
+          <attribute label="" color="#000000" field="" />
+          <axisSymbol>
+            <symbol force_rhr="0" name="" clip_to_extent="1" type="line" alpha="1">
+              <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+                <prop k="align_dash_pattern" v="0" />
+                <prop k="capstyle" v="square" />
+                <prop k="customdash" v="5;2" />
+                <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="customdash_unit" v="MM" />
+                <prop k="dash_pattern_offset" v="0" />
+                <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="dash_pattern_offset_unit" v="MM" />
+                <prop k="draw_inside_polygon" v="0" />
+                <prop k="joinstyle" v="bevel" />
+                <prop k="line_color" v="35,35,35,255" />
+                <prop k="line_style" v="solid" />
+                <prop k="line_width" v="0.26" />
+                <prop k="line_width_unit" v="MM" />
+                <prop k="offset" v="0" />
+                <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="offset_unit" v="MM" />
+                <prop k="ring_filter" v="0" />
+                <prop k="tweak_dash_pattern_on_corners" v="0" />
+                <prop k="use_custom_dash" v="0" />
+                <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option value="" name="name" type="QString" />
+                    <Option name="properties" />
+                    <Option value="collection" name="type" type="QString" />
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings priority="0" obstacle="0" showAll="1" dist="0" linePlacementFlags="18" zIndex="0" placement="1">
+        <properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks />
+        <checkConfiguration type="Map">
+          <Option name="QgsGeometryGapCheck" type="Map">
+            <Option value="0" name="allowedGapsBuffer" type="double" />
+            <Option value="false" name="allowedGapsEnabled" type="bool" />
+            <Option value="" name="allowedGapsLayer" type="QString" />
+          </Option>
+        </checkConfiguration>
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="type">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="type" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="type" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="type" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="type" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns>
+          <column name="id" hidden="0" width="-1" type="field" />
+          <column name="type" hidden="0" width="-1" type="field" />
+          <column hidden="1" width="-1" type="actions" />
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode># -*- coding: utf-8 -*-
+"""
+Les formulaires QGIS peuvent avoir une fonction Python qui sera appel&#233;e &#224; l'ouverture du formulaire.
+
+Utilisez cette fonction pour ajouter plus de fonctionnalit&#233;s &#224; vos formulaires.
+
+Entrez le nom de la fonction dans le champ "Fonction d'initialisation Python".
+Voici un exemple &#224; suivre:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget, "MyLineEdit")
+
+</editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field editable="1" name="id" />
+        <field editable="1" name="type" />
+      </editable>
+      <labelOnTop>
+        <field labelOnTop="0" name="id" />
+        <field labelOnTop="0" name="type" />
+      </labelOnTop>
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression>"id"</previewExpression>
+      <mapTip />
+    </maplayer>
+    <maplayer simplifyDrawingTol="1" simplifyDrawingHints="1" type="vector" simplifyAlgorithm="0" readOnly="0" minScale="100000000" autoRefreshEnabled="0" simplifyMaxScale="1" maxScale="0" simplifyLocal="1" geometry="Polygon" labelsEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" wkbType="MultiPolygon" refreshOnNotifyEnabled="0" autoRefreshTime="0">
+      <id>zone_particuliere_a7ef5bbd_a0a5_4386_a840_990f85731abf</id>
+      <datasource>dbname='{dbname}' host={host} port={port} user='{user}' password='{password}' sslmode=disable key='id' srid=32738 type=MultiPolygon checkPrimaryKeyUnicity='0' table="public"."zone_particuliere" (geom)</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Zone particuli&#232;re</layername>
+      <srs>
+        <spatialrefsys>
+          <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+          <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3188</srsid>
+          <srid>32738</srid>
+          <authid>EPSG:32738</authid>
+          <description>WGS 84 / UTM zone 38S</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier />
+        <parentidentifier />
+        <language />
+        <type>dataset</type>
+        <title />
+        <abstract />
+        <contact>
+          <name />
+          <organization />
+          <position />
+          <voice />
+          <fax />
+          <email />
+          <role />
+        </contact>
+        <links />
+        <fees />
+        <encoding />
+        <crs>
+          <spatialrefsys>
+            <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+            <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+            <srsid>3188</srsid>
+            <srid>32738</srid>
+            <authid>EPSG:32738</authid>
+            <description>WGS 84 / UTM zone 38S</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent>
+          <spatial dimensions="2" minx="0" crs="EPSG:32738" minz="0" maxz="0" maxx="0" miny="0" maxy="0" />
+          <temporal>
+            <period>
+              <start />
+              <end />
+            </period>
+          </temporal>
+        </extent>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins />
+      <layerDependencies />
+      <dataDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="d&#233;faut">
+        <map-layer-style name="d&#233;faut" />
+      </map-layer-style-manager>
+      <auxiliaryLayer />
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+      </flags>
+      <temporal fixedDuration="0" endExpression="" durationUnit="min" mode="0" endField="" durationField="" startField="" startExpression="" enabled="0" accumulate="0">
+        <fixedRange>
+          <start />
+          <end />
+        </fixedRange>
+      </temporal>
+      <renderer-v2 forceraster="0" symbollevels="0" enableorderby="0" type="singleSymbol">
+        <symbols>
+          <symbol force_rhr="0" name="0" clip_to_extent="1" type="fill" alpha="1">
+            <layer locked="0" pass="0" class="LinePatternFill" enabled="1">
+              <prop k="angle" v="135" />
+              <prop k="color" v="148,89,22,255" />
+              <prop k="distance" v="2" />
+              <prop k="distance_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="distance_unit" v="MM" />
+              <prop k="line_width" v="0.26" />
+              <prop k="line_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="outline_width_unit" v="MM" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+              <symbol force_rhr="0" name="@0@0" clip_to_extent="1" type="line" alpha="1">
+                <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+                  <prop k="align_dash_pattern" v="0" />
+                  <prop k="capstyle" v="square" />
+                  <prop k="customdash" v="5;2" />
+                  <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                  <prop k="customdash_unit" v="MM" />
+                  <prop k="dash_pattern_offset" v="0" />
+                  <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                  <prop k="dash_pattern_offset_unit" v="MM" />
+                  <prop k="draw_inside_polygon" v="0" />
+                  <prop k="joinstyle" v="bevel" />
+                  <prop k="line_color" v="148,89,22,255" />
+                  <prop k="line_style" v="solid" />
+                  <prop k="line_width" v="0.3" />
+                  <prop k="line_width_unit" v="MM" />
+                  <prop k="offset" v="0" />
+                  <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                  <prop k="offset_unit" v="MM" />
+                  <prop k="ring_filter" v="0" />
+                  <prop k="tweak_dash_pattern_on_corners" v="0" />
+                  <prop k="use_custom_dash" v="0" />
+                  <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                  <data_defined_properties>
+                    <Option type="Map">
+                      <Option value="" name="name" type="QString" />
+                      <Option name="properties" />
+                      <Option value="collection" name="type" type="QString" />
+                    </Option>
+                  </data_defined_properties>
+                </layer>
+              </symbol>
+            </layer>
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+              <prop k="align_dash_pattern" v="0" />
+              <prop k="capstyle" v="square" />
+              <prop k="customdash" v="5;2" />
+              <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="customdash_unit" v="MM" />
+              <prop k="dash_pattern_offset" v="0" />
+              <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="dash_pattern_offset_unit" v="MM" />
+              <prop k="draw_inside_polygon" v="0" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="line_color" v="148,89,22,255" />
+              <prop k="line_style" v="solid" />
+              <prop k="line_width" v="0.46" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="offset" v="0" />
+              <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="ring_filter" v="0" />
+              <prop k="tweak_dash_pattern_on_corners" v="0" />
+              <prop k="use_custom_dash" v="0" />
+              <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" name="name" type="QString" />
+                  <Option name="properties" />
+                  <Option value="collection" name="type" type="QString" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale />
+      </renderer-v2>
+      <customproperties>
+        <property value="0" key="embeddedWidgets/count" />
+        <property key="variableNames" />
+        <property key="variableValues" />
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer attributeLegend="1" diagramType="Histogram">
+        <DiagramCategory penWidth="0" minScaleDenominator="0" barWidth="5" penColor="#000000" sizeType="MM" penAlpha="255" sizeScale="3x:0,0,0,0,0,0" lineSizeScale="3x:0,0,0,0,0,0" scaleBasedVisibility="0" spacing="5" rotationOffset="270" direction="0" minimumSize="0" backgroundColor="#ffffff" width="15" diagramOrientation="Up" spacingUnitScale="3x:0,0,0,0,0,0" lineSizeType="MM" height="15" enabled="0" opacity="1" maxScaleDenominator="1e+08" scaleDependency="Area" labelPlacementMethod="XHeight" backgroundAlpha="255" spacingUnit="MM" showAxis="1">
+          <fontProperties style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" />
+          <attribute label="" color="#000000" field="" />
+          <axisSymbol>
+            <symbol force_rhr="0" name="" clip_to_extent="1" type="line" alpha="1">
+              <layer locked="0" pass="0" class="SimpleLine" enabled="1">
+                <prop k="align_dash_pattern" v="0" />
+                <prop k="capstyle" v="square" />
+                <prop k="customdash" v="5;2" />
+                <prop k="customdash_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="customdash_unit" v="MM" />
+                <prop k="dash_pattern_offset" v="0" />
+                <prop k="dash_pattern_offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="dash_pattern_offset_unit" v="MM" />
+                <prop k="draw_inside_polygon" v="0" />
+                <prop k="joinstyle" v="bevel" />
+                <prop k="line_color" v="35,35,35,255" />
+                <prop k="line_style" v="solid" />
+                <prop k="line_width" v="0.26" />
+                <prop k="line_width_unit" v="MM" />
+                <prop k="offset" v="0" />
+                <prop k="offset_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <prop k="offset_unit" v="MM" />
+                <prop k="ring_filter" v="0" />
+                <prop k="tweak_dash_pattern_on_corners" v="0" />
+                <prop k="use_custom_dash" v="0" />
+                <prop k="width_map_unit_scale" v="3x:0,0,0,0,0,0" />
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option value="" name="name" type="QString" />
+                    <Option name="properties" />
+                    <Option value="collection" name="type" type="QString" />
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings priority="0" obstacle="0" showAll="1" dist="0" linePlacementFlags="18" zIndex="0" placement="1">
+        <properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks />
+        <checkConfiguration type="Map">
+          <Option name="QgsGeometryGapCheck" type="Map">
+            <Option value="0" name="allowedGapsBuffer" type="double" />
+            <Option value="false" name="allowedGapsEnabled" type="bool" />
+            <Option value="" name="allowedGapsLayer" type="QString" />
+          </Option>
+        </checkConfiguration>
+      </geometryOptions>
+      <legend type="default-vector" />
+      <referencedLayers />
+      <fieldConfiguration>
+        <field configurationFlags="None" name="id">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_value">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="None" name="json_correction">
+          <editWidget type="TextEdit">
+            <config>
+              <Option />
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias index="0" name="" field="id" />
+        <alias index="1" name="" field="json_value" />
+        <alias index="2" name="" field="json_correction" />
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="id" />
+        <default applyOnUpdate="0" expression="" field="json_value" />
+        <default applyOnUpdate="0" expression="" field="json_correction" />
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="id" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_value" />
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="json_correction" />
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="id" desc="" />
+        <constraint exp="" field="json_value" desc="" />
+        <constraint exp="" field="json_correction" desc="" />
+      </constraintExpressions>
+      <expressionfields />
+      <attributeactions>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas" />
+      </attributeactions>
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
+        <columns>
+          <column name="id" hidden="0" width="-1" type="field" />
+          <column name="json_value" hidden="0" width="-1" type="field" />
+          <column name="json_correction" hidden="0" width="-1" type="field" />
+          <column hidden="1" width="-1" type="actions" />
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+      <storedexpressions />
+      <editform tolerant="1" />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode># -*- coding: utf-8 -*-
+"""
+Les formulaires QGIS peuvent avoir une fonction Python qui sera appel&#233;e &#224; l'ouverture du formulaire.
+
+Utilisez cette fonction pour ajouter plus de fonctionnalit&#233;s &#224; vos formulaires.
+
+Entrez le nom de la fonction dans le champ "Fonction d'initialisation Python".
+Voici un exemple &#224; suivre:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+	geom = feature.geometry()
+	control = dialog.findChild(QWidget, "MyLineEdit")
+
+</editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field editable="1" name="id" />
+        <field editable="1" name="json_correction" />
+        <field editable="1" name="json_value" />
+      </editable>
+      <labelOnTop>
+        <field labelOnTop="0" name="id" />
+        <field labelOnTop="0" name="json_correction" />
+        <field labelOnTop="0" name="json_value" />
+      </labelOnTop>
+      <dataDefinedFieldProperties />
+      <widgets />
+      <previewExpression>"id"</previewExpression>
+      <mapTip />
+    </maplayer>
+  </projectlayers>
+  <layerorder>
+    <layer id="amorce_1affe605_1cc8_45c3_b4f2_2c8d2b68f9a3" />
+    <layer id="annotation_98812208_b19a_4afc_984d_6afa4266c0f2" />
+    <layer id="ligne_exclusion_5a936e3a_b95b_456a_903f_c668a5149f9f" />
+    <layer id="ligne_particuliere_03bfbe08_09e3_4bb7_9bd7_06516b32ba0e" />
+    <layer id="lot_a2b819e0_a3c2_45e6_b2f1_4f6941d194f8" />
+    <layer id="parcelle_1865cc46_85c9_442b_9759_68a6a1a22233" />
+    <layer id="point_construction_f9772fe2_c742_478d_8ca2_b21489444b38" />
+    <layer id="point_controle_e96447cd_6f16_4b94_8388_69d8aa716a59" />
+    <layer id="voisin_dcd324d9_9166_4c45_882a_82ac806276c6" />
+    <layer id="zone_exclusion_d854e33f_77f4_4a86_add4_e72f58eb6620" />
+    <layer id="zone_particuliere_a7ef5bbd_a0a5_4386_a840_990f85731abf" />
+  </layerorder>
+  <properties>
+    <Digitizing>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
+    <Gui>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
+    <Legend>
+      <filterByMap type="bool">false</filterByMap>
+    </Legend>
+    <Measure>
+      <Ellipsoid type="QString">EPSG:7030</Ellipsoid>
+    </Measure>
+    <Measurement>
+      <AreaUnits type="QString" />
+      <DistanceUnits type="QString" />
+    </Measurement>
+    <PAL>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <SearchMethod type="int">0</SearchMethod>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <TextFormat type="int">0</TextFormat>
+      <UnplacedColor type="QString">255,0,0,255</UnplacedColor>
+    </PAL>
+    <Paths>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <PositionPrecision>
+      <Automatic type="bool">true</Automatic>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
+    <SpatialRefSys>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
+  </properties>
+  <dataDefinedServerProperties>
+    <Option type="Map">
+      <Option value="" name="name" type="QString" />
+      <Option name="properties" />
+      <Option value="collection" name="type" type="QString" />
+    </Option>
+  </dataDefinedServerProperties>
+  <visibility-presets />
+  <transformContext />
+  <projectMetadata>
+    <identifier />
+    <parentidentifier />
+    <language />
+    <type />
+    <title />
+    <abstract />
+    <links />
+    <author>admin</author>
+    <creation>2023-05-30T10:55:59</creation>
+  </projectMetadata>
+  <Annotations />
+  <Layouts />
+  <Bookmarks />
+  <ProjectViewSettings UseProjectScales="0">
+    <Scales />
+    <DefaultViewExtent xmax="771652.03543972980696708" xmin="698164.89928195055108517" ymin="7668172.6166984848678112" ymax="7718997.94437980093061924">
+      <spatialrefsys>
+        <wkt>PROJCRS["WGS 84 / UTM zone 38S",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["UTM zone 38S",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",45,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",10000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Between 42&#176;E and 48&#176;E, southern hemisphere between 80&#176;S and equator, onshore and offshore. Madagascar."],BBOX[-80,42,0,48]],ID["EPSG",32738]]</wkt>
+        <proj4>+proj=utm +zone=38 +south +datum=WGS84 +units=m +no_defs</proj4>
+        <srsid>3188</srsid>
+        <srid>32738</srid>
+        <authid>EPSG:32738</authid>
+        <description>WGS 84 / UTM zone 38S</description>
+        <projectionacronym>utm</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </DefaultViewExtent>
+  </ProjectViewSettings>
+  <ProjectTimeSettings timeStepUnit="h" cumulativeTemporalRange="0" frameRate="1" timeStep="1" />
+  <ProjectDisplaySettings>
+    <BearingFormat id="bearing">
+      <Option type="Map">
+        <Option value="" name="decimal_separator" type="QChar" />
+        <Option value="6" name="decimals" type="int" />
+        <Option value="0" name="direction_format" type="int" />
+        <Option value="0" name="rounding_type" type="int" />
+        <Option value="false" name="show_plus" type="bool" />
+        <Option value="true" name="show_thousand_separator" type="bool" />
+        <Option value="false" name="show_trailing_zeros" type="bool" />
+        <Option value="" name="thousand_separator" type="QChar" />
+      </Option>
+    </BearingFormat>
+  </ProjectDisplaySettings>
+</qgis>

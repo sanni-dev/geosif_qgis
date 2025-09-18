@@ -1,0 +1,74 @@
+{
+    "tables": {
+        "logger_xform": {
+            "file": false,
+            "save_temporary_id": true,
+            "delete": false,
+            "id_field": "id",
+            "bureau_table": {
+                "table": "kobo_form_empty",
+                "id_field": "id",
+                "uniq_field_bureau_to_kobo": {
+                    "uuid": {
+                        "field": "uuid",
+                        "type": "string"
+                    }
+                },
+                "match_fields_bureau_to_kobo": {}
+            },
+            "where": "WHERE [logger_xform_by_bureau]"
+        },
+        "logger_instance": {
+            "file": true,
+            "save_temporary_id": true,
+            "delete": true,
+            "id_field": "id",
+            "join_tables": [
+                "logger_xform ON logger_xform.id = logger_instance.xform_id"
+            ],
+            "select_fields": [
+                "LOWER(UNACCENT(logger_xform.json::json->>'title')) as kobo_form_empty_title",
+                "[id_parcelle]",
+                "logger_xform.uuid as logger_xform_uuid"
+            ],
+            "bureau_table": {
+                "table": "kobo_form_data",
+                "id_field": "id",
+                "uniq_field_bureau_to_kobo": {
+                    "uuid": {
+                        "field": "uuid",
+                        "type": "string"
+                    }
+                },
+                "match_fields_bureau_to_kobo": {
+                    "kobo_form_empty_id": {
+                        "table": "logger_xform",
+                        "field": "xform_id"
+                    }
+                }
+            },
+            "where": "WHERE [bureau]"
+        },
+        "logger_attachment": {
+            "file": false,
+            "save_temporary_id": false,
+            "delete": false,
+            "id_field": "id",
+            "join_tables": [
+                "logger_instance ON logger_instance.id = logger_attachment.instance_id"
+            ],
+            "bureau_table": {
+                "table": "kobo_doc_attachment",
+                "id_field": "id",
+                "uniq_field_bureau_to_kobo": {},
+                "match_fields_bureau_to_kobo": {
+                    "kobo_form_data_id": {
+                        "table": "logger_instance",
+                        "field": "instance_id"
+                    }
+                }
+            },
+            "where": "WHERE [bureau]"
+        }
+    }
+}

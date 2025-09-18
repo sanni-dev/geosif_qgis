@@ -1,0 +1,122 @@
+{
+    "qgis": {
+        "parametre": {
+            "label": "Paramètres",
+            "access": true
+        },
+        "gestion_bureaux": {
+            "label": "Gestion des bureaux",
+            "access": true
+        },
+        "gestion_utilisateurs": {
+            "label": "Gestion des utilisateurs",
+            "access": true
+        },
+        "voir_donnees_db": {
+            "label": "Voir toutes les données de la base de données",
+            "access": true
+        },
+        "export_params": {
+            "label": "Exporter les paramètres",
+            "access": true
+        },
+        "import_params": {
+            "label": "Importer les paramètres",
+            "access": true
+        },
+        "supprimer_filtre": {
+            "label": "Supprimer Filtre",
+            "access": true
+        },
+        "extraction_proprietaire": {
+            "label": "Extraction des propriétaires",
+            "access": true
+        },
+        "generer_cf": {
+            "label": "Générer un CF",
+            "access": true
+        },
+        "generer_registre": {
+            "label": "Générer un registre",
+            "access": true
+        },
+        "sql_to_csv": {
+            "label": "Editeur SQL",
+            "access": true
+        },
+        "tool_parcelle_box": {
+            "label": "Actions sur parcelle",
+            "access": true
+        },
+        "ouvrir_lot": {
+            "label": "Ouvrir un lot",
+            "access": true
+        },
+        "parcelles_sans_formulaires": {
+            "label": "Parcelles sans formulaires",
+            "access": true
+        },
+        "formulaires_sans_parcelles": {
+            "label": "Formulaires sans parcelles",
+            "access": true
+        },
+        "incoherence_identifiants": {
+            "label": "Incohérence des identifiants",
+            "access": true
+        },
+        "parcelle_liasse_incomplete": {
+            "label": "Parcelle avec une liasse incomplète",
+            "access": true
+        },
+        "refresh_view": {
+            "label": "Refresh view",
+            "access": true
+        },
+        "controle_geometrique": {
+            "label": "Contrôle géométrique",
+            "access": true
+        }
+    },
+    "webapp": {
+        "search_form": {
+            "label": "Recherche de formulaires",
+            "access": true
+        },
+        "search_form_barcode": {
+            "label": "Recherche de formulaires par code barre",
+            "access": true
+        },
+        "statistiques": {
+            "label": "Statistiques",
+            "access": false
+        },
+        "liste_bureaux": {
+            "label": "Liste des bureaux",
+            "access": false
+        },
+        "liste_lots": {
+            "label": "Liste des lots",
+            "access": false
+        },
+        "creer_formulaire": {
+            "label": "Créer formulaire",
+            "access": false
+        },
+        "couche_systeme": {
+            "label": "Couche système",
+            "access": false
+        },
+        "liasse": {
+            "label": "Liasse",
+            "access": false
+        },
+        "enregistrer_form": {
+            "label": "Enregistrer un formulaire",
+            "access": false
+        },
+        "controle_form": {
+            "label": "Formulaire de contrôle",
+            "access": false
+        }
+    }
+}

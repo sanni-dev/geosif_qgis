@@ -1,0 +1,37 @@
+{
+    "tables": {
+        "bureau": {
+            "id_field": "id"
+        },
+        "lot": {
+            "id_field": "id"
+        },
+        "parcelle": {
+            "id_field": "id"
+        },
+        "lot_parcelle": {
+            "id_field": "id_parcelle;id_lot"
+        },
+        "type_mesure": {
+            "id_field": "id"
+        },
+        "type_point": {
+            "id_field": "id"
+        },
+        "kobo_form_empty": {
+            "id_field": "id"
+        },
+        "kobo_form_data_status": {
+            "id_field": "id"
+        },
+        "kobo_form_data": {
+            "id_field": "id"
+        },
+        "kobo_doc_attachment": {
+            "id_field": "id"
+        },
+        "parcelle_liasse": {
+            "id_field": "id_parcelle;id_liasse"
+        }
+    }
+}

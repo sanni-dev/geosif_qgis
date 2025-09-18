@@ -1,0 +1,10 @@
+{
+    "tables": [
+        "sys_configuration_table",
+        "sys_table_fields",
+        "sys_table_fields_list",
+        "sys_lst_reference",
+        "liasse",
+        "statut_liasse"
+    ]
+}

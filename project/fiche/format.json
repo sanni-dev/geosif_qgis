@@ -1,0 +1,16 @@
+{
+    "uuid": "formhub/uuid",
+    "traceur": "info_generale/as_traceur",
+    "formulaire": "info_generale/as_formulaire",
+    "org": "info_generale/as_org",
+    "region_parcelle": "info_generale/region_parcelle",
+    "district_parcelle": "info_generale/district_parcelle",
+    "commune_parcelle": "info_generale/commune_parcelle",
+    "fokontany_parcelle": "info_generale/fokontany_parcelle",
+    "hameau_parcelle": "info_generale/hameau_parcelle",
+    "lot": "info_generale/lot",
+    "nb_parcelle": "info_generale/nb_parcelle",
+    "photographie": "fiche_presence/photographie",
+    "parcelle":"code_barre/parcelle"
+
+}

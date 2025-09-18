@@ -1,0 +1,6 @@
+config_data = {
+    "application.json": {"mode": "DEV", "type": "atelier", "token": "sqdsqdsqdsqdsqdsqdsqd", "url_django_atelier": "http://127.0.0.1:8002/", "url_django_bureau": "http://127.0.0.1:8002/", "url_web_app_atelier": "http://192.168.88.130/OGEPAF-SRC/dev/", "url_web_app_bureau": "http://192.168.88.130/OGEPAF-SRC/dev/", "nom_bl": "Buhinyuza", "compte": "Ce PC", "dir_atelier": "D:/dataGeosif/", "dir_bureau": "D:/dataGeosif/", "url_kobo": "ttp://kf.kobo.local", "disque_ppl": "D", "disque_local": "D", "buffer": 10.0, "path": {"dir_data": "", "dir_batch": ""}},
+    "data_AT.json": {"host": "localhost", "port": "5432", "password": "pg", "dbname": "geosifv2", "user": "postgres", "ftp": {"host": "192.168.137.253", "user": "ftp_web_at", "password": "123456"}, "date_format": "fr"},
+    "data_BL.json": {"host": "localhost", "port": "5432", "password": "pg", "dbname": "geosifv2", "user": "postgres", "ftp": {"host": "192.168.137.253", "user": "ftp_web_bl", "password": "123456"}, "date_format": "fr"},
+    "data_kobo_BL.json": {"host": "localhost", "port": "5432", "password": "pg", "dbname": "test_kobocat_bur", "user": "postgres", "date_format": "fr", "ftp": {"host": "192.168.0.2", "user": "ftp_kobo", "password": "123456"}}
+}

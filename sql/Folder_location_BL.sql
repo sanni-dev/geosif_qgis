@@ -1,0 +1,2 @@
+INSERT INTO public.folder_location (id_parcelle, atelier, bureau, terrain)
+SELECT id, false as atelier, true bureau, false terrain  from public.parcelle WHERE id NOT IN (SELECT id_parcelle FROM public.folder_location);

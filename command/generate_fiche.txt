@@ -1,0 +1,1 @@
+python D:/mandoto/fp.pyc [json] [id_parcelle] [dest_dir] [list_attachment]

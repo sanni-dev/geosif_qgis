@@ -1,0 +1,11 @@
+{
+    "parcelle_in_json_data": [
+        "collecteur/parcelle_id",
+        "collecteur/parcelle_id_txt"
+    ],
+    "new_form_demande": {
+        "geom": "_geolocation",
+        "parcelle": "collecteur/parcelle_id",
+        "title": "demande"
+    }
+}

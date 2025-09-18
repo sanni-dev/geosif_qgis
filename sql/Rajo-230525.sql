@@ -1,0 +1,1 @@
+ALTER TABLE public.zone_particuliere ALTER COLUMN geom type geometry(MultiPolygon,29701);

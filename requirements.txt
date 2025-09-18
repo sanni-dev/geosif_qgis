@@ -1,0 +1,10 @@
+sshtunnel==0.4.0
+fpdf2
+PyPDF2
+python-barcode
+Pillow==11.3.0 --only-binary Pillow
+requests
+reportlab==4.4.3 --only-binary reportlab
+qrcode==6.1
+ftputil
+fpdf

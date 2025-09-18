@@ -1,0 +1,20 @@
+{
+    "legendes": [
+        {
+            "label": "CADASTRE",
+            "icon": "images/icon_cadastre.png"
+        },
+        {
+            "label": "TITRE",
+            "icon": "images/icon_titre.png"
+        },
+        {
+            "label": "Certificat",
+            "icon": "images/icon_certificats.png"
+        },
+        {
+            "label": "Demandes parcelles",
+            "icon": "images/icon_demandes_parcelles.png"
+        }        
+    ]
+}

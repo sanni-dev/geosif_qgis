@@ -1,0 +1,64 @@
+{
+    "data": [{
+        "libelle": "Parcelle sans aucun formulaire",
+        "code": "parc_sans_form",
+        "bloquante": true
+    },{
+        "libelle": "Parcelle sans géométrie",
+        "code": "parc_sans_geom",
+        "bloquante": true
+    },{
+        "libelle": "Parcelles croisées",
+        "code": "parc_croi",
+        "bloquante": true
+    },{
+        "libelle": "Points sans géométrie",
+        "code": "pt_sans_geoms",
+        "bloquante": true
+    },{
+        "libelle": "Voisin sans géométrie",
+        "code": "voisin_sans_geom",
+        "bloquante": true
+    },{
+        "libelle": "Formulaire sans parcelle",
+        "code": "form_sans_parc",
+        "bloquante": true
+    },{
+        "libelle": "Identifiants incohérents pour les parcelles et les formulaires",
+        "code": "id_inc_parc_form",
+        "bloquante": true
+    },{
+        "libelle": "Doublons d'identifiants dans les parcelles et les formulaires",
+        "code": "dbl_id_parc_form",
+        "bloquante": true
+    },{
+        "libelle": "Recouvrement d'une parcelle avec une zone d'exclusion",
+        "code": "rec_parc_avec_zn_exclu",
+        "bloquante": true
+    },{
+        "libelle": "Identifiants manquants",
+        "code": "id_manq",
+        "bloquante": false
+    },{
+        "libelle": "Recouvrement d'une parcelle avec une autre",
+        "code": "rec_parc_avc_autre",
+        "bloquante": false
+    },{
+        "libelle": "Parcelle sortant du lot",
+        "code": "parc_sortant_lot",
+        "bloquante": false
+    },{
+        "libelle": "Parcelle avec des liasses incomplète",
+        "code": "parc_liasse_incomplete",
+        "bloquante": false
+    },{
+        "libelle": "Parcelle avec superficie supérieure à 10.000 ha",
+        "code": "parc_superficie_elevee",
+        "bloquante": true
+    },{
+        "libelle": "Parcelle sortant de la zone administrative",
+        "code": "parc_sortant_zone_admin",
+        "bloquante": false
+    }],
+    "buffer": "0.0"
+}
